@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张明 — 个人介绍</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', sans-serif; background: #f5f4f0; color: #1a1a1a; line-height: 1.6; }
+
+  .site { max-width: 860px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+
+  .hero { display: flex; align-items: center; gap: 2rem; padding: 2.5rem 2rem; background: #fff; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 12px; margin-bottom: 1.5rem; }
+  .avatar { width: 88px; height: 88px; border-radius: 50%; background: #E6F1FB; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 500; color: #185FA5; flex-shrink: 0; }
+  .hero-text h1 { font-size: 24px; font-weight: 500; color: #1a1a1a; margin-bottom: 4px; }
+  .hero-text .title { font-size: 14px; color: #666; margin-bottom: 12px; }
+  .hero-text p { font-size: 15px; color: #555; line-height: 1.7; }
+  .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; background: #E6F1FB; color: #185FA5; }
+
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+  .card { background: #fff; border: 0.5px solid rgba(0,0,0,0.1); border-radius: 12px; padding: 1.25rem 1.5rem; }
+  .card h2 { font-size: 13px; font-weight: 500; color: #888; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 1rem; display: flex; align-items: center; gap: 8px; }
+  .card h2 i { font-size: 16px; }
+
+  .skill-row { margin-bottom: 14px; }
+  .skill-row:last-child { margin-bottom: 0; }
+  .skill-label { display: flex; justify-content: space-between; font-size: 14px; color: #1a1a1a; margin-bottom: 5px; }
+  .skill-pct { color: #888; font-size: 13px; }
+  .bar-bg { height: 5px; background: #eee; border-radius: 4px; }
+  .bar-fill { height: 5px; border-radius: 4px; background: #185FA5; }
+
+  .timeline-item { display: flex; gap: 12px; margin-bottom: 16px; }
+  .timeline-item:last-child { margin-bottom: 0; }
+  .dot-col { display: flex; flex-direction: column; align-items: center; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #185FA5; flex-shrink: 0; margin-top: 4px; }
+  .dot-line { width: 1px; flex: 1; background: #e0e0e0; margin-top: 4px; }
+  .timeline-content { flex: 1; padding-bottom: 4px; }
+  .timeline-content strong { font-size: 14px; font-weight: 500; color: #1a1a1a; display: block; }
+  .timeline-content span { font-size: 13px; color: #666; }
+  .timeline-content .period { font-size: 12px; color: #185FA5; margin-bottom: 2px; display: block; }
+
+  .hobby-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .hobby-item { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: #f5f4f0; border-radius: 8px; font-size: 14px; color: #1a1a1a; }
+  .hobby-item i { font-size: 18px; color: #185FA5; }
+
+  .contact-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 0.5px solid rgba(0,0,0,0.08); font-size: 14px; }
+  .contact-row:last-child { border-bottom: none; }
+  .contact-row i { font-size: 17px; color: #185FA5; width: 20px; }
+  .contact-row span { color: #888; min-width: 60px; }
+  .contact-row a { color: #1a1a1a; text-decoration: none; }
+  .contact-row a:hover { color: #185FA5; }
+
+  .full-card { margin-bottom: 1.5rem; }
+  .story-text { font-size: 15px; color: #555; line-height: 1.8; }
+  .story-text strong { color: #1a1a1a; font-weight: 500; }
+
+  @media (max-width: 560px) {
+    .grid2 { grid-template-columns: 1fr; }
+    .hero { flex-direction: column; text-align: center; }
+    .tags { justify-content: center; }
+    .hobby-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    body { background: #1a1a18; color: #e8e6df; }
+    .hero, .card { background: #242422; border-color: rgba(255,255,255,0.1); }
+    .hero-text h1, .timeline-content strong, .skill-label { color: #e8e6df; }
+    .hero-text p, .story-text, .timeline-content span, .contact-row a { color: #aaa; }
+    .hobby-item { background: #2e2e2c; color: #e8e6df; }
+    .bar-bg { background: #333; }
+    .dot-line { background: #333; }
+    .contact-row { border-color: rgba(255,255,255,0.08); }
+    .contact-row a { color: #e8e6df; }
+    .tag { background: #0c447c; color: #b5d4f4; }
+  }
+</style>
+</head>
+<body>
+<div class="site">
+
+  <div class="hero">
+    <div class="avatar">张明</div>
+    <div class="hero-text">
+      <h1>张明</h1>
+      <p class="title">产品经理 · 上海</p>
+      <p>我是一名拥有 5 年经验的互联网产品经理，专注于用户体验与数据驱动的产品设计，擅长将复杂业务需求转化为清晰的产品方案。</p>
+      <div class="tags">
+        <span class="tag">产品策略</span>
+        <span class="tag">用户研究</span>
+        <span class="tag">数据分析</span>
+        <span class="tag">敏捷开发</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2><i class="ti ti-chart-bar"></i>专业技能</h2>
+      <div class="skill-row">
+        <div class="skill-label">产品规划 <span class="skill-pct">90%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:90%"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">数据分析 <span class="skill-pct">82%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:82%"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">用户研究 <span class="skill-pct">88%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:88%"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">原型设计 <span class="skill-pct">75%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:75%"></div></div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">项目管理 <span class="skill-pct">85%</span></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:85%"></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2><i class="ti ti-briefcase"></i>工作与教育经历</h2>
+      <div class="timeline-item">
+        <div class="dot-col"><div class="dot"></div><div class="dot-line"></div></div>
+        <div class="timeline-content">
+          <span class="period">2022 — 至今</span>
+          <strong>高级产品经理</strong>
+          <span>ABC科技有限公司</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot-col"><div class="dot"></div><div class="dot-line"></div></div>
+        <div class="timeline-content">
+          <span class="period">2020 — 2022</span>
+          <strong>产品经理</strong>
+          <span>XYZ互联网平台</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot-col"><div class="dot"></div><div class="dot-line"></div></div>
+        <div class="timeline-content">
+          <span class="period">2018 — 2020</span>
+          <strong>产品助理</strong>
+          <span>DEF创业公司</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="dot-col"><div class="dot"></div></div>
+        <div class="timeline-content">
+          <span class="period">2014 — 2018</span>
+          <strong>工商管理学士</strong>
+          <span>复旦大学</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card full-card">
+    <h2><i class="ti ti-user"></i>关于我</h2>
+    <p class="story-text">
+      我成长于一个对技术充满好奇的家庭，这让我从小就对"事物是如何运转的"深感着迷。
+      大学期间偶然接触了产品设计课程，从此找到了自己真正热爱的事业——<strong>将人的需求与技术可能性连接在一起</strong>。<br><br>
+      工作之余，我热衷于组织团队徒步活动，相信团队协作的精神在户外与职场同样重要。
+      我也是一个业余摄影爱好者，用镜头记录城市中那些被忽略的美好细节。
+    </p>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2><i class="ti ti-heart"></i>兴趣爱好</h2>
+      <div class="hobby-grid">
+        <div class="hobby-item"><i class="ti ti-camera"></i>摄影</div>
+        <div class="hobby-item"><i class="ti ti-mountain"></i>徒步</div>
+        <div class="hobby-item"><i class="ti ti-book"></i>阅读</div>
+        <div class="hobby-item"><i class="ti ti-device-gamepad"></i>独立游戏</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2><i class="ti ti-mail"></i>联系方式</h2>
+      <div class="contact-row"><i class="ti ti-mail"></i><span>邮箱</span><a href="mailto:zhangming@email.com">zhangming@email.com</a></div>
+      <div class="contact-row"><i class="ti ti-brand-wechat"></i><span>微信</span><a href="#">zhangming_pm</a></div>
+      <div class="contact-row"><i class="ti ti-brand-linkedin"></i><span>领英</span><a href="https://linkedin.com/in/zhangming" target="_blank">linkedin.com/in/zhangming</a></div>
+      <div class="contact-row"><i class="ti ti-map-pin"></i><span>城市</span><a href="#">上海，中国</a></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
